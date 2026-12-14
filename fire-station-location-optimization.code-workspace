@@ -1,0 +1,10 @@
+{
+  "folders": [
+    { "name": "ETL Pipeline", "path": "etl_pipeline" },
+    { "name": "EDA",          "path": "eda" },
+    { "name": "Modeling",     "path": "modeling" }
+  ],
+  "settings": {
+    "python.defaultInterpreterPath": "${workspaceFolder}/.venv/Scripts/python.exe"
+  }
+}

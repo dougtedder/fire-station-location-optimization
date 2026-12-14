@@ -1,0 +1,2 @@
+# nbstripout runs as a git filter (see .gitattributes) — no pre-commit hook needed
+repos: []

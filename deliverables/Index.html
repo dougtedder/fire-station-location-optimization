@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>the fire department — Station Feasibility Findings</title>
+<style>
+  body { font-family: -apple-system, "Segoe UI", Roboto, sans-serif; max-width: 900px;
+         margin: 2em auto; padding: 0 1em; color: #222; line-height: 1.5; }
+  h1 { border-bottom: 2px solid #b22; padding-bottom: 0.3em; }
+  h2 { margin-top: 1.8em; color: #b22; }
+  ul { padding-left: 1.4em; }
+  li { margin: 0.4em 0; }
+  a { color: #06c; text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  .note { background: #fffceb; border-left: 4px solid #e0c000; padding: 0.6em 1em;
+          margin: 1em 0; font-size: 0.95em; }
+  code { background: #f4f4f4; padding: 0.1em 0.3em; border-radius: 3px; font-size: 0.9em; }
+</style>
+</head>
+<body>
+
+<h1>Fire Station Location Optimizer &mdash; Findings</h1>
+
+<p>
+This folder contains the deliverables from the station-placement feasibility
+study. Start with the <a href="Reading-Guide.md">Reading Guide</a> for a short
+walk-through of what each map and table shows; then explore the maps and
+tables linked below.
+</p>
+
+<div class="note">
+All files in this bundle open with no install. The maps render in any modern
+browser; the tables open in Excel.
+</div>
+
+<h2>Station maps</h2>
+<p>
+Interactive maps showing the proposed station locations, incident density
+heatmap, isochrone bands (<b>●</b> filled = ≤6 min short coverage,
+<b>○</b> hollow = ≤8 min long coverage), and existing stations. Zoom and
+pan with the mouse.
+</p>
+<ul>
+  <li><b>Recommended layout (Balanced Response Time, locked, 4 stations):</b>
+      <a href="../Results/figures/balanced_zone_response_times_locked_central_4_stations.html">balanced_zone_response_times_locked_central_4_stations.html</a></li>
+  <li>Balanced Response Time (locked) — other station counts:
+      <a href="../Results/figures/balanced_zone_response_times_locked_central_3_stations.html">3 stations</a>,
+      <a href="../Results/figures/balanced_zone_response_times_locked_central_5_stations.html">5 stations</a>,
+      <a href="../Results/figures/balanced_zone_response_times_locked_central_6_stations.html">6 stations</a></li>
+  <li>Balanced Response Time (unconstrained — no required existing station):
+      <a href="../Results/figures/balanced_zone_response_times_unconstrained_3_stations.html">3 stations</a>,
+      <a href="../Results/figures/balanced_zone_response_times_unconstrained_4_stations.html">4 stations</a>,
+      <a href="../Results/figures/balanced_zone_response_times_unconstrained_5_stations.html">5 stations</a>,
+      <a href="../Results/figures/balanced_zone_response_times_unconstrained_6_stations.html">6 stations</a></li>
+  <li>Coverage (locked):
+      <a href="../Results/figures/coverage_locked_central_3_stations.html">3 stations</a>,
+      <a href="../Results/figures/coverage_locked_central_4_stations.html">4 stations</a></li>
+  <li>Coverage (unconstrained):
+      <a href="../Results/figures/coverage_unconstrained_3_stations.html">3 stations</a>,
+      <a href="../Results/figures/coverage_unconstrained_4_stations.html">4 stations</a></li>
+  <li>Town context:
+      <a href="../Results/figures/candidates_vs_demand_map.html">candidate sites vs incident density</a>,
+      <a href="../Results/figures/demand_by_zone_map.html">demand by district</a></li>
+</ul>
+
+<h2>Tables</h2>
+<ul>
+  <li><a href="../Results/tables/historic_response_times.xlsx">Historic response times</a>
+      &mdash; baseline dispatch-to-arrival, per district.</li>
+  <li><a href="../Results/tables/balanced_zone_response_times_locked_central.xlsx">Balanced Response Time (locked) results</a>
+      &mdash; multi-sheet workbook: Stations, Historic vs Projected, per-station-count zone breakdowns.</li>
+  <li><a href="../Results/tables/balanced_zone_response_times_unconstrained.xlsx">Balanced Response Time (unconstrained) results</a>
+      &mdash; same structure, without the primary station lock.</li>
+  <li><a href="../Results/tables/coverage_locked_central.xlsx">Coverage (locked)</a>
+      &mdash; stations and historic comparison.</li>
+  <li><a href="../Results/tables/coverage_unconstrained.xlsx">Coverage (unconstrained)</a>
+      &mdash; stations and historic comparison.</li>
+</ul>
+
+<h2>Supporting charts</h2>
+<ul>
+  <li><a href="../Results/figures/k_sweep.png">k_sweep.png</a> &mdash; how coverage and
+      response time improve as more stations are added (locked-central runs).</li>
+  <li><a href="../Results/figures/k_sweep_unconstrained.png">k_sweep_unconstrained.png</a>
+      &mdash; same chart for the unconstrained runs.</li>
+  <li><a href="../Results/figures/demand_by_zone.png">demand_by_zone.png</a> &mdash;
+      incident counts by district.</li>
+  <li><a href="../Results/figures/candidates_vs_demand.png">candidates_vs_demand.png</a>
+      &mdash; candidate station sites overlaid on incident density.</li>
+  <li><a href="../Results/figures/drive_time_validation_post.png">drive_time_validation_post.png</a>
+      &mdash; calibrated OSM drive time vs observed (model validation).</li>
+</ul>
+
+<h2>For the data refresher</h2>
+<p>
+If new dispatch data has arrived since the bundle was built, the
+<a href="../scripts/RefreshData.bat">RefreshData.bat</a> script in this
+install will regenerate <code>incident_master.csv</code>. To also update
+the proposed station layouts to reflect the new data, run
+<code>scripts\RerunModeling.bat</code> (optional, 5&ndash;30 min).
+</p>
+
+<p style="margin-top: 3em; color: #888; font-size: 0.85em;">
+Fire Station Location Optimizer &mdash; 
+</p>
+
+</body>
+</html>

@@ -1,0 +1,57 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# Claude
+.claude/*
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.bak*
+
+# Data outputs
+ModelInputData/*.csv
+ModelInputData/*.parquet
+Results/**/*.png
+Results/**/*.svg
+Results/**/*.html
+Results/**/*.csv
+Results/**/*.xlsx
+Results/*.npy
+Results/*.pkl
+Results/*.zip
+
+# Keep folder structure but not raw data by default
+RawInputData/*
+!RawInputData/.gitkeep
+ModelInputData/*
+!ModelInputData/.gitkeep
+Results/figures/*
+!Results/figures/.gitkeep
+Results/tables/*
+!Results/tables/.gitkeep
+
+# Build items
+*.egg-info/
+build/
+dist/
+
+# osmnx HTTP cache (created by load_road_network in the working directory)
+cache/
+
+# Inno Setup compiler output — the built .exe (150-300 MB) is a build artifact, not source
+scripts/installer/Output/

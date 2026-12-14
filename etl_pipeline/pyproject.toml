@@ -1,0 +1,40 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "fire-station-etl"
+version = "0.1.0"
+description = "Repeatable extraction and analytics scaffold for fire department station feasibility analysis."
+readme = "README.md"
+requires-python = ">=3.13,<3.14"
+dependencies = [
+    "pandas>=2.2",
+    "numpy>=2.1",
+    "openpyxl>=3.1",
+    "xlrd>=2.0.2",
+    "xlsxwriter>=3.2",
+    "pyarrow>=18.0",
+    "matplotlib>=3.9",
+    "plotly>=5.24",
+    "pre-commit>=4.6",
+    "nbstripout>=0.9",
+]
+
+[project.optional-dependencies]
+dev = [
+    "jupyterlab>=4.2",
+    "notebook>=7.2",
+    "ipykernel>=6.29",
+    "pytest>=8.0",
+    "black>=24.0",
+]
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
